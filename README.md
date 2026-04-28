@@ -1,4 +1,4 @@
-# urbaneja_app
+# ETVSU_App
 
 A new Flutter project.
 
